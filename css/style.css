@@ -1,0 +1,571 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&family=Cherry+Swash:wght@400;700&family=Spicy+Rice&display=swap');
+
+body {
+    font-family: 'Anybody', sans-serif;
+    font-weight: bold;
+    color: #1e1e1e;
+    margin: 0;
+    background-color: #F5E5DA;
+    width: 1920px;
+}
+
+ul {
+    margin: 0;
+    padding-bottom: 15px;
+    list-style: none;
+}
+
+a {
+    color: #1e1e1e;
+    margin-left: 10px;
+}
+
+.logo {
+    margin: 0;
+    width: 263px;
+    height: 172px;
+}
+
+.topnav {
+    font-size: 18px;
+    width: 1440px;
+    background-color: #E9B960;
+    margin: 0 auto;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.topnav, .main-nav {
+    display: flex;
+}
+
+.main-nav {
+    margin: 0 auto;
+}
+
+.main-nav a:hover {
+    color: #592C4F;
+}
+
+.logo {
+    margin: 0;
+    padding-left: 100px;
+    padding-top: 10px;
+}
+
+.main-nav a {
+    padding: 10px 15px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+}
+
+.main-nav li a:hover {
+    display: block;
+    background-color: #ead3c3;
+}
+
+header {
+    background-image: url("../images/HP_Banner_Bg.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: #EAD3C3;
+    width: 1440px;
+    height: 859.03px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header h1 { 
+    font-family: "Spicy Rice", serif;
+    font-weight: 400;
+    font-size: 100px;
+    color: #a372ab;
+    text-align: center; 
+    margin-top: -100px;
+    margin-bottom: 0px;
+}
+
+header p {
+    font-family: "Cherry Swash", serif;
+    font-weight: bold;
+    line-height: 1.6;
+    font-size: 40px;
+    color: #1e1e1e;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.center {
+    margin: 0 auto;
+}
+
+.center2 { 
+    margin: 30px 0 0 -25px;
+    padding-left: 12px;
+}
+
+.center a:hover, .center2 a:hover {
+    color: #ead3c3;
+    background-color: #592C4F;
+}
+
+.cta {
+    background-color: #E9b03f;
+    padding: .2em .5em;
+    display: inline-block;
+    border-radius: 10px;
+    font-family: "Cherry Swash", serif;
+    font-size: 28px;
+    font-weight: 400;
+    text-decoration: none;
+    color:#1e1e1e;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.5);
+}
+
+.button {
+    padding: .2em .5em;
+    display: inline-block;
+    border-radius: 5px;
+    font-family: "Cherry Swash", serif;
+    font-size: 28px;
+    color: #ead3c3;
+    text-decoration: none;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.5);
+}
+
+.button1 {
+    background-color: #c16278;
+    font-size: 26px;
+}
+
+.button2 {
+    background-color: #179ed0;
+}
+
+.abutton {
+    margin: -180px;
+    margin-left: -205px;
+    padding-bottom: 250px;
+}
+
+.move {
+    padding-left: 25px;
+}
+
+.row {
+    width: 1440px;
+    background-color: #EAD3C3;
+    margin: 0 auto;
+    padding-top: 20px;
+    display: flex;
+}
+
+.row h2 {
+    font-family: 'Spicy Rice', serif;
+    font-weight: 400;
+    font-size: 65px;
+    margin: 0;
+}
+
+.row p {
+    font-size: 18px;
+    line-height: 2;
+}
+
+.title1 { 
+    color: #c16278;
+}
+
+.title2 { 
+    color: #179ed0;
+}
+
+.music-inspires {
+    padding: 125px 125px;
+    justify-content: space-between;
+}
+
+.experience {
+    padding: 50px 125px;
+    padding-bottom: 170px;
+    justify-content: space-between;
+}
+
+.img-f1 {
+    padding-top: 100px;
+    padding-right: 100px;
+    width: 494.86px;
+    height: 654.55px;
+}
+
+.img2-f1 {
+    padding-top: 40px;
+    padding-left: 100px;
+    width: 494.86px;
+    height: 654.55px;
+}
+
+.ds {
+    background-image: url("../images/HP_F3_Bg.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 1440px;
+    height: 577.5px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.ds h1, .ds h2, .s h1 {
+    color: #ead3c3;
+}
+
+.ds h1, .ds h2, .ds p, .s h1, .s p {
+    text-align: center;
+}
+
+.ds h1, .s h1 {
+    font-family: "Spicy Rice", serif;
+    font-weight: 400;
+    font-size: 70px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+.s h1 {
+    margin-bottom: 0px;
+    margin-top: -50px;
+}
+
+.ds h1 {
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+.ds h2 {
+    font-family: "Cherry Swash", serif;
+    font-size: 40px;
+}
+
+.ds p, .s p {
+    padding-bottom: 10px;
+    line-height: 1.6;
+}
+
+.ds p {
+    font-size: 18px;
+}
+
+.s p {
+    font-size: 20px;
+}
+
+.f4 {
+    background-color: #EAD3C3;
+    width: 1440px;
+    margin: 0 auto;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.trio {
+    width: 1440px;
+    margin-top: 50px;
+    margin-left: 28px; 
+    display: flex;
+    justify-content: center;
+}
+ 
+.artists {
+    font-family: 'Spicy Rice', serif;
+    font-weight: 400;
+    font-size: 70px;
+    color: #c16278;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 0px;
+}
+
+ .trio-box {
+     padding: 110px 0;
+     margin: 0 10px;
+ }
+ 
+ .trio-one, .trio-two, .trio-three {
+    background-repeat: no-repeat;
+    padding-right: 20px;
+    width: 417.27px;
+    height: 612px;
+ }
+
+ .trio-one {
+     background-image: url("../images/HP_A1.svg");
+ }
+ 
+ .trio-two {
+     background-image: url("../images/HP_A2.svg");
+ }
+ 
+ .trio-three {
+     background-image: url("../images/HP_A3.svg");
+ }
+
+ footer {
+    width: 1440px;
+    margin: 0 auto;
+    background-color: #E9B960;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+footer p {
+    font-size: 20px;
+}
+
+footer img {
+    padding-top: 50px;
+    width: 263px;
+    height: 172px;
+}
+
+.ftitle {
+    font-family: 'Spicy Rice', serif;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.shift {
+    margin-left: -10px;
+}
+
+.shift1 {
+    margin-right: 15px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    padding-right: 20px;
+}
+
+.festival {
+    text-align: left;
+}
+
+.help {
+    text-align: center;
+}
+
+.contact {
+    text-align: right;
+}
+
+.footmenu {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 2;
+}
+
+.footmenu li {
+    list-style: none;
+}
+
+.footmenu a {
+    text-decoration: none;
+}
+
+.footmenu a:hover {
+    color: #ead3c3;
+}
+
+.fa-brands {
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+.fa-facebook {
+    margin-right: 50px;
+}
+
+.inline {
+    display: inline-block;
+    
+}
+
+.copy {
+    font-size: 12px;
+    justify-content: flex-end;
+}
+
+
+
+
+.spbanner {
+    background-image: url("../images/SP_Banner_Bg.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 1440px;
+    height: 770px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sph1 {
+    color: #179ed0;
+    padding-top: 100px;
+}
+
+.donations {
+    padding: 115px 115px;
+    justify-content: center;
+}
+
+.title3 {
+    color: #a372ab;
+}
+
+.button3 { 
+    background-color: #a372ab;
+}
+
+.center3 {
+    padding-left: 12px;
+}
+
+.rowf1 {
+    padding-bottom: 80px;
+}
+
+.f1img {
+    padding-top: 80px;
+    padding-right: 100px;
+    width: 518px;
+    height: 654.55px;
+}
+
+.s {
+    background-image: url("../images/SP_F2_Bg.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 1440px;
+    height: 647px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.scholarships {
+    display: flex;
+    justify-content: center;
+    padding-right: 45px;
+}
+
+.space {
+    margin-right: 70px;
+}
+
+.f2title {
+    font-family: "Cherry Swash", serif;
+    font-size: 25px;
+    color: #ead3c3;
+    padding-bottom: 10px;
+}
+
+.f2sbtitle {
+    font-size: 20px;
+    padding-bottom: 10px;
+    line-height: 1.6;
+}
+
+.f2title, .f2sbtitle {
+    text-align: center;
+    justify-content: space-between;
+}
+
+.f3 {
+    background-color: #EAD3C3;
+    width: 1440px;
+    margin: 0 auto;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.f3button {
+    padding-top: 10px;
+    padding-bottom: 102px;
+}
+
+.recipients {
+    font-family: 'Spicy Rice', serif;
+    font-weight: 400;
+    font-size: 70px;
+    color: #179ed0;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 0px;
+}
+
+.r {
+    width: 1440px;
+    margin-top: 50px;
+    display: inline-flex;
+    justify-content: space-evenly;
+}
+
+.r-box {
+    padding: 10px 0;
+    margin: 0 10px;
+ }
+ 
+ .r-one, .r-two, .r-three {
+    background-repeat: no-repeat;
+    width: 417.27px;
+    height: 556.36px;
+ }
+
+ .r-one {
+     background-image: url("../images/SP_F3_R1.svg");
+ }
+ 
+ .r-two {
+     background-image: url("../images/SP_F3_R2.svg");
+ }
+ 
+ .r-three {
+     background-image: url("../images/SP_F3_R3.svg");
+ }
+
+.rname {
+    display: flex;
+    align-self: center;
+ }
+
+.f3 li {
+    font-family: 'Anybody', sans-serif;
+    text-align: center;
+ }
+
+.size {
+    font-size: 25px;
+ }
+
+ .size2 {
+    font-size: 18px;
+ }
+
+ 
